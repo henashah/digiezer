@@ -722,6 +722,19 @@ body {
   color: var(--text-muted);
 }
 
+/* Who We Are */
+.who-we-are {
+  border-top: 1px solid var(--border-color);
+}
+
+.who-we-are .credibility-card p + p {
+  margin-top: 1rem;
+}
+
+.who-we-are .credibility-card strong {
+  color: var(--text-main);
+}
+
 /* Responsive Breakpoints */
 @media (max-width: 960px) {
   .hero, .section-heading, .service-layout, .impact-intro, 
@@ -735,5 +748,8 @@ body {
   .footer-top {
     flex-direction: column;
     gap: 2rem;
+  }
+  .footer-links {
+    flex-wrap: wrap;
   }
 }
